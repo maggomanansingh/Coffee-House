@@ -1,0 +1,43 @@
+ul{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 41px;
+}
+
+ul li{
+    list-style-type: none;
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    
+}
+.navDiv{
+    width: 100vw;
+    position: fixed;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 49%;
+    /* border-radius: 50%; */
+    /* background-image: linear-gradient(328deg,rgba(82, 63, 251, 1) 6%, rgba(70, 200, 251, 1) 40%, rgba(237, 252, 70, 1) 77%); */
+    background-color: transparent;
+}
+
+.nav-elements{
+    text-decoration: none;
+}
+
+
+.logo{
+    display: flex;
+    gap: 2px;
+    justify-items: center;
+    align-items: center;
+    font-family: papyrus;
+    font-weight: bolder;
+    font-size: 2em;
+}
+.nav-img{
+    max-height: 39px;
+}

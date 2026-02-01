@@ -1,0 +1,59 @@
+.hero-div-about {
+    padding-top: 62px;
+    display: flex;
+    justify-content: start;
+    /* gap: 55vw; */
+}
+
+.hero-div-about h1 {
+    padding-inline: 6vw;
+    font-weight: bold;
+    display: flex;
+    width: 93vw;
+    font-size: 4em;
+    text-align: end;
+    justify-content: center;
+    align-items: end;
+    font-style: italic;
+    font-family: papyrus;
+    color: rgb(84 58 18);
+}
+
+.story-div {
+    padding-top: 60px;
+}
+
+
+
+
+.about-ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8vw;
+}
+
+.about-li {
+    padding: 0px 8px;
+    font-family: cursive;
+    padding-top: 10px;
+    font-size: 1.1em;
+    text-align: center;
+    border-radius: 15px;
+    /* background-color: rgb(248, 240, 232); */
+    background-image: url("public/v1010-77a1.jpg");
+
+    list-style-type: none;
+    color: rgb(0, 0, 0);
+    min-height: 350px;
+    width: 20vw;
+}
+
+#Coffee-img-about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40%;
+    height: 400px;
+    width: 400px;
+}

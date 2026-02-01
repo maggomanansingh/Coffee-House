@@ -1,0 +1,81 @@
+.whole-div {
+  padding-top: 100px;
+  min-height: 100vh;
+}
+
+.text-div {
+  justify-self: anchor-center;
+  grid-area: text;
+  margin-inline: 20px;
+  color: white;
+  /* color: #143030; */
+  background-image: url("public/board.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  /* background-color: black; */
+  width: 600px;
+  height: auto;
+  text-align: center;
+  padding: 30px;
+  font-size: 35px;
+}
+
+.diabatic-div {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  /* background: linear-gradient(322deg, rgba(179, 238, 174, 1) 0%, rgba(228, 198, 150, 1) 33%, rgba(203, 173, 207, 1) 56%, rgba(120, 222, 205, 1) 74%, rgba(148, 187, 233, 1) 91%);; */
+
+
+}
+
+.btn-div {
+  grid-area: btn;
+  display: flex;
+  gap: 5px;
+  justify-content: space-around;
+  align-items: center;
+  /* background: linear-gradient(322deg, rgba(179, 238, 174, 1) 0%, rgba(228, 198, 150, 1) 33%, rgba(203, 173, 207, 1) 56%, rgba(120, 222, 205, 1) 74%, rgba(148, 187, 233, 1) 91%);; */
+  padding-top: 50px;
+  padding-bottom: 25px;
+}
+
+.btn1-div {
+
+  grid-area: btn1;
+  display: flex;
+  gap: 5px;
+  justify-content: space-around;
+  align-items: center;
+  /* background: linear-gradient(322deg, rgba(179, 238, 174, 1) 0%, rgba(228, 198, 150, 1) 33%, rgba(203, 173, 207, 1) 56%, rgba(120, 222, 205, 1) 74%, rgba(148, 187, 233, 1) 91%);; */
+  padding-top: 50px;
+  padding-bottom: 25px;
+}
+
+button {
+  border: 2px solid black;
+  border-radius: 21px;
+  font-size: 15px;
+  font-weight: bold;
+  padding: 12px 40px;
+}
+
+button:hover {
+  border: 2px solid rgb(61, 52, 35);
+  background-color: rgb(117, 101, 72);
+  color: rgb(255, 255, 255);
+  box-shadow: 10px 10x 5px rgba(238, 239, 238, 0);
+  cursor: pointer;
+}
+
+.order-div {
+  display: grid;
+  grid-template-areas:
+    "text text"
+    "btn btn1"
+  ;
+  /* justify-content: flex-end;
+  align-items: baseline;
+  gap: 19vw; */
+
+}
